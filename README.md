@@ -19,6 +19,7 @@
 | [**Teryaq Market**](https://github.com/KasemMAlkhalaf/teryaq-market) | Multi-vendor marketplace · Flutter customer app, Next.js seller & admin dashboards | [market.kasemalkhalaf.org](https://market.kasemalkhalaf.org) |
 | [**Teryaq Bank**](https://github.com/KasemMAlkhalaf/teryaq-bank) | Digital wallet · double-entry ledger, QR payments, merchant API, staff dashboard | [bank.kasemalkhalaf.org](https://bank.kasemalkhalaf.org) |
 | [**Teryaq Deploy**](https://github.com/KasemMAlkhalaf/teryaq-deploy) | The whole platform on one server · Docker Compose + Caddy + HTTPS | [teryaq.kasemalkhalaf.org](https://teryaq.kasemalkhalaf.org) |
+| [**Kasho**](https://github.com/KasemMAlkhalaf/kasho) | Restaurant POS · Django REST API, Flutter cashier app, QR ordering, Teryaq Bank payments | [kasho.kasemalkhalaf.org](https://kasho.kasemalkhalaf.org/dashboard/login) |
 | [**Gym Management**](https://github.com/KasemMAlkhalaf/gym-management) | Arabic gym management system · Django | [gym.kasemalkhalaf.org](https://gym.kasemalkhalaf.org) |
 | [**Portfolio**](https://github.com/KasemMAlkhalaf/portfolio) | My personal website | [kasemalkhalaf.org](https://kasemalkhalaf.org) |
 
